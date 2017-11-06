@@ -2,7 +2,7 @@ Fields are class property.
 
 You need to import *fields* library ``from openerp import models, fields``.
 
-Models have an attribute called **_fields** contains all fields declared into.
+Models have an attribute called **_fields** contains all fields declared into. You may also want to use the **fields_get()** function in order to query the fields list of a model.
 
 In inheritance you can change only one attribute of the field.
 
