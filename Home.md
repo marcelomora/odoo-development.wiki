@@ -1,1 +1,1 @@
-Welcome to the odoo-development wiki!
+Welcome to the odoo-module-scaffolding-project wiki!
